@@ -1,0 +1,1 @@
+Kruskal's Algorithm is a greedy algorithm used to find the Minimum Spanning Tree (MST) of a connected, weighted, undirected graph. It sorts all edges in increasing order of weight and selects the smallest edges without forming cycles. The process continues until V − 1 edges are selected, giving the minimum total cost of the spanning tree.
